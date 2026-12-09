@@ -1,0 +1,55 @@
+[
+	{
+		"id":0,
+		"nome":"lab infocad",
+		"descrizione":"laboratorio di tpsit",
+		"piano":0,
+		"responsabile":"Giordano",
+		"capienza":30,
+		"immagine":"https://www.xxx.it/foto.jpg",
+		"prenotazioni":[
+			{
+				"id":22,
+				"data":"09/12/2026",
+				"oraInizio":"8:00",
+				"oraFine":"10:00",
+				"posti":10,
+				"utente":{
+					"nome":"aaa",
+					"cognome":"bbb"
+				}
+			},
+			{
+				"id":23,
+				"data":"10/12/2026",
+				"oraInizio":"9:00",
+				"oraFine":"10:00",
+				"posti":15,
+				"utente":{
+					"nome":"aaa",
+					"cognome":"bbb"
+				}
+			}
+		]
+	},
+	{
+		"id":1,
+		"nome":"lab sistemi",
+		"descrizione":"laboratorio di sistemi",
+		"piano":-1,
+		"responsabile":"Dalbesio",
+		"capienza":35,
+		"immagine":"https://www.yyy.it/foto.jpg",
+		"prenotazioni":[]
+	},
+	{
+		"id":2,
+		"nome":"lab telecomunicazioni",
+		"descrizione":"laboratorio di telecomunicazioni",
+		"piano":-1,
+		"responsabile":"Mury",
+		"capienza":28,
+		"immagine":"https://www.zzz.it/foto.jpg",
+		"prenotazioni":[]
+	}
+]
